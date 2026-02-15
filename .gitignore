@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Build outputs / caches
+dist/
+build/
+out/
+.cache/
+.temp/
+tmp/
+*.tsbuildinfo
+
+# Frontend build artifacts (admin is optional and should be built in CI/CD)
+admin/dist/
+admin/.umi/
+admin/.umi-production/
+admin/.umi-test/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.history/
+
+# Archives and local scratch files
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+_pdf_extract*.txt
+
+# Backups
+*.bak
+*~

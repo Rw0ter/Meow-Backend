@@ -1,0 +1,6 @@
+{
+  "watch": ["src"],
+  "ext": "js",
+  "ignore": ["storage/**", "docs/**", "tests/**", "admin/**", "**/*.md"],
+  "delay": "300"
+}

@@ -1,0 +1,33 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "Provincial competition B-module teaching backend (Express + Bearer Token + RESTful APIs)",
+  "main": "src/server.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "predev": "npm install && npm run admin:install && npm run admin:build",
+    "dev": "nodemon src/server.js",
+    "test": "node --test tests/api.test.js",
+    "db:reset": "node -e \"require('./src/data/db').reset(); console.log('database reset')\"",
+    "admin:install": "npm install --prefix admin",
+    "admin:build": "npm run build --prefix admin",
+    "admin:dev": "npm run start --prefix admin"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "morgan": "^1.10.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11",
+    "supertest": "^7.2.2"
+  }
+}
